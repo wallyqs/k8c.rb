@@ -1,0 +1,493 @@
+{
+  "target": "ruby",
+  "kinds": [
+    {
+      "kind": "api_object",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "api_quantity",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "api_time",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "apply_configuration",
+      "classification": "semantic"
+    },
+    {
+      "kind": "apply_fields",
+      "classification": "semantic"
+    },
+    {
+      "kind": "auth_headers",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "auth_info_complete",
+      "classification": "semantic"
+    },
+    {
+      "kind": "auth_info_load",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "auth_info_merge_config",
+      "classification": "semantic"
+    },
+    {
+      "kind": "build_config_from_flags",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "build_config_from_getter",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "cache_key",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "cache_store",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "cached_file_token",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "candidate_config",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "candidate_controller",
+      "classification": "semantic"
+    },
+    {
+      "kind": "client_do",
+      "classification": "semantic"
+    },
+    {
+      "kind": "client_headers",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "client_namespace",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "client_raw",
+      "classification": "semantic"
+    },
+    {
+      "kind": "client_stream",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "client_throttle",
+      "classification": "semantic"
+    },
+    {
+      "kind": "client_tls",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "conflict_defaults",
+      "classification": "semantic"
+    },
+    {
+      "kind": "copy_client_config",
+      "classification": "semantic"
+    },
+    {
+      "kind": "default_path_options",
+      "classification": "semantic"
+    },
+    {
+      "kind": "default_server_url",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "default_versioned_api_path",
+      "classification": "semantic"
+    },
+    {
+      "kind": "deferred_client_config",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "deferred_namespace",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "deferred_raw_config",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "discover",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "discovery_get",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "discovery_media",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "discovery_request",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "dynamic_do",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "dynamic_pages",
+      "classification": "semantic"
+    },
+    {
+      "kind": "dynamic_request",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "empty_config_error",
+      "classification": "semantic"
+    },
+    {
+      "kind": "event_selector",
+      "classification": "semantic"
+    },
+    {
+      "kind": "exec_credential_decode",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "exec_credential_error",
+      "classification": "semantic"
+    },
+    {
+      "kind": "exec_credential_expired",
+      "classification": "semantic"
+    },
+    {
+      "kind": "exec_credential_request",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "filter_events",
+      "classification": "semantic"
+    },
+    {
+      "kind": "in_cluster_config",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "informer_schedule",
+      "classification": "semantic"
+    },
+    {
+      "kind": "informer_update",
+      "classification": "semantic"
+    },
+    {
+      "kind": "is_config_empty",
+      "classification": "semantic"
+    },
+    {
+      "kind": "is_configuration_invalid",
+      "classification": "semantic"
+    },
+    {
+      "kind": "is_context_not_found",
+      "classification": "semantic"
+    },
+    {
+      "kind": "is_empty_config_error",
+      "classification": "semantic"
+    },
+    {
+      "kind": "kubeconfig_confirm_usable",
+      "classification": "semantic"
+    },
+    {
+      "kind": "kubeconfig_decode",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "kubeconfig_default_filename",
+      "classification": "semantic"
+    },
+    {
+      "kind": "kubeconfig_encode",
+      "classification": "semantic"
+    },
+    {
+      "kind": "kubeconfig_flatten",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "kubeconfig_load",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "kubeconfig_loading_rules",
+      "classification": "semantic"
+    },
+    {
+      "kind": "kubeconfig_minify",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "kubeconfig_parse",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "kubeconfig_redact",
+      "classification": "semantic"
+    },
+    {
+      "kind": "kubeconfig_relativize_paths",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "kubeconfig_resolve_paths",
+      "classification": "semantic"
+    },
+    {
+      "kind": "kubeconfig_shorten",
+      "classification": "semantic"
+    },
+    {
+      "kind": "kubeconfig_validate",
+      "classification": "semantic"
+    },
+    {
+      "kind": "kubeconfig_write",
+      "classification": "semantic"
+    },
+    {
+      "kind": "kubeconfig_write_to_file",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "kubectl_parse",
+      "classification": "semantic"
+    },
+    {
+      "kind": "kubectl_run",
+      "classification": "semantic"
+    },
+    {
+      "kind": "kubectl_run_client",
+      "classification": "semantic"
+    },
+    {
+      "kind": "kubernetes_user_agent",
+      "classification": "semantic"
+    },
+    {
+      "kind": "leader_config",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "leader_election",
+      "classification": "semantic"
+    },
+    {
+      "kind": "lease_lock",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "lease_record",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "lease_spec",
+      "classification": "semantic"
+    },
+    {
+      "kind": "load_exec_credential",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "load_exec_credential_from_env",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "load_tls_files",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "loading_rules_starting_config",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "merged_raw_config",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "missing_config_message",
+      "classification": "semantic"
+    },
+    {
+      "kind": "modify_config",
+      "classification": "semantic"
+    },
+    {
+      "kind": "new_kubeconfig_part",
+      "classification": "semantic"
+    },
+    {
+      "kind": "parse_timeout",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "path_clean",
+      "classification": "semantic"
+    },
+    {
+      "kind": "path_dir",
+      "classification": "semantic"
+    },
+    {
+      "kind": "path_join",
+      "classification": "semantic"
+    },
+    {
+      "kind": "path_make_abs",
+      "classification": "semantic"
+    },
+    {
+      "kind": "path_options_starting_config",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "path_options_view",
+      "classification": "semantic"
+    },
+    {
+      "kind": "path_rel",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "path_resolve",
+      "classification": "semantic"
+    },
+    {
+      "kind": "path_segment_errors",
+      "classification": "semantic"
+    },
+    {
+      "kind": "preferred_resources",
+      "classification": "semantic"
+    },
+    {
+      "kind": "queue_limiter",
+      "classification": "semantic"
+    },
+    {
+      "kind": "redirect_chain",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "reflector_read",
+      "classification": "semantic"
+    },
+    {
+      "kind": "remove_namespaces_prefix",
+      "classification": "semantic"
+    },
+    {
+      "kind": "rest_client_info",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "rest_config",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "rest_mapping",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "rest_request",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "rest_result",
+      "classification": "semantic"
+    },
+    {
+      "kind": "rest_retry",
+      "classification": "semantic"
+    },
+    {
+      "kind": "rest_warnings",
+      "classification": "semantic"
+    },
+    {
+      "kind": "retry_on_conflict",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "server_url_for",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "split_cache_key",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "split_discovery",
+      "classification": "semantic"
+    },
+    {
+      "kind": "typed_do",
+      "classification": "semantic"
+    },
+    {
+      "kind": "typed_request",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "url_backoff",
+      "classification": "semantic"
+    },
+    {
+      "kind": "url_parse",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "url_resolve",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "validate_plugin_policy",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "watch_events",
+      "classification": "semantic"
+    },
+    {
+      "kind": "watch_stream",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "work_queue",
+      "classification": "semantic"
+    },
+    {
+      "kind": "yaml_parse",
+      "classification": "validation-error"
+    },
+    {
+      "kind": "yaml_text",
+      "classification": "validation-error"
+    }
+  ]
+}

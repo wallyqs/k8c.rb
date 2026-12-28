@@ -1,0 +1,48 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+require_relative "../lib/k8c"
+require_relative "../lib/k8c/os_files"
+
+class ProcessInput
+  def stream_input = $stdin
+
+  def run_program(spec)
+    path = spec.fetch("path")
+    argv = [[path, path], *spec.fetch("args")]
+    unless spec.fetch("completion")
+      exec({ "KUBECTL_PATH" => File.expand_path($PROGRAM_NAME) }, *argv)
+    end
+    # Keep stdin inherited. Reading it here could block an interactive shell.
+    IO.pipe do |out, out_write|
+      IO.pipe do |err, err_write|
+        pid = Process.spawn(*argv, out: out_write, err: err_write)
+        out_write.close
+        err_write.close
+        errors = Thread.new { err.binmode.read.force_encoding(Encoding::UTF_8).scrub }
+        output = out.binmode.read.force_encoding(Encoding::UTF_8).scrub
+        _, status = Process.wait2(pid)
+        return { "stdout" => output, "stderr" => errors.value, "exit" => status.exitstatus || 1 }
+      end
+    end
+  rescue SystemCallError => e
+    { "failure" => e.message.split(" - ").first.downcase }
+  end
+
+  def read_input(prompt, line)
+    unless prompt.empty?
+      $stdout.write(prompt)
+      $stdout.flush
+    end
+    text = (line ? $stdin.gets : $stdin.read).to_s
+    K8C::CommandRead.new(text: text.dup.force_encoding(Encoding::UTF_8).scrub, prompted: true)
+  end
+end
+
+terminal = $stdout.respond_to?(:tty?) && $stdout.tty?
+# Unix argv and env are bytes. A C locale can give UTF-8 input an
+# ASCII encoding tag, which prevents a lookup against decoded config keys.
+utf8 = ->(value) { value.dup.force_encoding(Encoding::UTF_8).scrub }
+status = K8C.run_kubectl([*ARGV.map(&utf8)], ENV.to_h.transform_values(&utf8),
+                         utf8.call(Dir.pwd), ProcessInput.new, $stdout, $stderr, terminal, K8C::OSFileSystem.new)
+exit(status)
