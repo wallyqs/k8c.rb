@@ -1,7 +1,7 @@
 {
   "target": "ruby",
   "tag": "v0.1.0",
-  "source_commit": "0c615a2fe6c0fe53cf090bbb4510d44a4d5d0f19",
+  "source_commit": "5c0e204644fd88e867b41db4aa451234e84e8813",
   "package_files": [
     ".gitignore",
     "LICENSE",

@@ -2,7 +2,7 @@
 
 Gem::Specification.new do |spec|
   spec.name = "k8c"
-  spec.version = "0.1.0"
+  spec.version = "0.1.1"
   spec.summary = "Kubernetes client runtime in Ruby"
   spec.description = "client-go's behavior compiled into pure Ruby."
   spec.authors = ["Waldemar Quevedo"]

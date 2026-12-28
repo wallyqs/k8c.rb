@@ -4,9 +4,9 @@
   "kubectl_commit": "30b3ecddc9bbf43edf608ffc9c247da875278712",
   "spdy": {
     "repository": "https://github.com/wallyqs/spdy.dev",
-    "commit": "71cbf7c4ac6085cdeb3c41aecd47035bc2f839b3",
+    "commit": "e12fe4db9531c2b273495e08479ae0a43dd2ed6d",
     "version": "0.1.0",
-    "manifest_sha256": "119fe43adf73e14c9b78fe0ea6c819cf01c89c493d716910766029ffa6cec481"
+    "manifest_sha256": "96c03cb2289fafa5f31d844c4994a95373c591fd2c754b64e399db7b00ef4c59"
   },
   "target": "ruby",
   "package": "k8c",

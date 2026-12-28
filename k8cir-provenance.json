@@ -1,9 +1,9 @@
 {
   "spdy": {
     "repository": "https://github.com/wallyqs/spdy.dev",
-    "commit": "71cbf7c4ac6085cdeb3c41aecd47035bc2f839b3",
+    "commit": "e12fe4db9531c2b273495e08479ae0a43dd2ed6d",
     "version": "0.1.0",
-    "manifest_sha256": "119fe43adf73e14c9b78fe0ea6c819cf01c89c493d716910766029ffa6cec481"
+    "manifest_sha256": "96c03cb2289fafa5f31d844c4994a95373c591fd2c754b64e399db7b00ef4c59"
   },
   "spdy_files": {
     "LICENSES/spdy-LICENSE.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
@@ -17,15 +17,15 @@
   "target": "ruby",
   "enforced": true,
   "ok": true,
-  "emitted_functions": 1360,
-  "total_functions": 1360,
+  "emitted_functions": 1361,
+  "total_functions": 1361,
   "emitted_data_tables": 15,
   "total_data_tables": 15,
-  "emitted_lines": 130862,
-  "total_lines": 133300,
+  "emitted_lines": 130938,
+  "total_lines": 133376,
   "file": "ruby/lib/k8c.rb",
-  "region_sha256": "9729090579a103bbffe85b3c678a26ea978ad9ccb96b5e7198c70ad384bede81",
-  "source_sha256": "f73631609dfdb8c4d34a5e17eb9ba0af8ec79a43b8e2d5fbbfa12123a528695d",
+  "region_sha256": "a23b3453f5b53937681361880d4fd5418acebd2d4c93471be14e69134d87f21e",
+  "source_sha256": "ba31d38774a33f3ef4404c11b5aa15f07685365eba607b287ea390bf6393c193",
   "functions": [
     "add_credentials",
     "add_param",
@@ -860,6 +860,7 @@
     "explain_type",
     "explain_version",
     "explain_wrap",
+    "fail_api_type",
     "fail_json",
     "fail_json_type",
     "fail_unknown_kind",

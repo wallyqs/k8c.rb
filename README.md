@@ -163,7 +163,7 @@ k8c-kubectl plugin list
 ```
 
 - `exec`, `attach`, `cp`, and interactive `run`/`debug` require WebSocket v5 (`cp` needs `tar` in the container).
-- `port-forward` negotiates SPDY over WebSocket with direct SPDY fallback via the bundled [spdy.dev 0.1.0 runtime](https://github.com/wallyqs/spdy.dev/commit/71cbf7c4ac6085cdeb3c41aecd47035bc2f839b3).
+- `port-forward` negotiates SPDY over WebSocket with direct SPDY fallback via the bundled [spdy.dev 0.1.0 runtime](https://github.com/wallyqs/spdy.dev/commit/e12fe4db9531c2b273495e08479ae0a43dd2ed6d).
 - `-v=9` logs masked headers, a curl command, and timings without payloads; review logs before sharing.
 - `proxy` and `port-forward` expose your credentials to callers; keep listeners on localhost or a private Unix socket.
 - Plugins, completions, `edit`, and `diff` run programs from `PATH`; use a trusted `PATH` and preview mutations with `--dry-run=client` or `--dry-run=server`.
